@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<widget
+    id="conclusion.digitalclock.DigitalClock"
+    pluginWidget="true"
+    needsEntityContext="false"
+    offlineCapable="true"
+    supportedPlatform="Web"
+    xmlns="http://www.mendix.com/widget/1.0/"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.mendix.com/widget/1.0/ ../node_modules/mendix/custom_widget.xsd"
+>
+    <name>Digital Clock</name>
+    <description>Digital clock to show on a page</description>
+    <icon />
+    <properties>
+        <propertyGroup caption="Klok Instellingen">
+            <property key="updateIntervalMs" type="integer" required="true" defaultValue="5000">
+                <caption>Update Interval (ms)</caption>
+                <description>De frequentie in milliseconden waarmee de klok moet updaten.</description>
+            </property>
+            <property key="roundSeconds" type="boolean" required="true" defaultValue="false">
+                <caption>Seconden afronden op interval</caption>
+                <description>Rond de seconden af naar het dichtstbijzijnde veelvoud van het update-interval.</description>
+            </property>
+        </propertyGroup>
+    </properties>
+</widget>
